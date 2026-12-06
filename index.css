@@ -1,0 +1,449 @@
+/* Importation de la police Poppins  */
+@import url('https://googleapis.com');
+
+/* Réinitialisation générale */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', 'Trebuchet MS', sans-serif;
+    background-color: #f4f2f7;
+    color: #1f1b33;
+    line-height: 1.7;
+}
+
+/* Animation d'apparition au chargement */
+@keyframes apparition {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Bandeau supérieur sombre avec image d'arrière-plan */
+.hero-sombre {
+    background-color: #0b0714;
+    background-image: url("images/hero-fluide.png");
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 22px 6% 85px 6%;
+    border-bottom: 3px solid #e11d74;
+}
+
+/* Barre de navigation principale (Flexbox) */
+header {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto 70px auto;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.logo img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 12px;
+    border: 1px solid #9b7bb8;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin: 0 18px;
+}
+
+nav ul a {
+    color: #e4dff0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+/* Lien actif de la page courante */
+nav ul li:first-child a {
+    color: white;
+    font-weight: bold;
+    border-bottom: 2px solid #e11d74;
+    padding-bottom: 4px;
+}
+
+nav ul a:hover {
+    color: #e11d74;
+}
+
+/* Boutons d'action dans l'en-tête */
+.nav-actions {
+    display: flex;
+    align-items: center;
+}
+
+.btn-contour {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 8px 20px;
+    border: 1px solid white;
+    border-radius: 20px;
+    margin-right: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-contour:hover {
+    background-color: white;
+    color: #0b0714;
+}
+
+.btn-plein {
+    background-color: #6a4c93;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 8px 20px;
+    border: 1px solid #9b7bb8;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-plein:hover {
+    background-color: #e11d74;
+    border-color: #e11d74;
+}
+
+/* Présentation principale dans le bandeau supérieur */
+.hero-contenu {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    animation: apparition 0.8s;
+}
+
+.hero-texte {
+    width: 52%;
+}
+
+.hero-sous-titre {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #e38ab0;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.hero-texte h1 {
+    font-size: 50px;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+
+.hero-desc {
+    font-size: 15px;
+    color: #d4cee0;
+    margin-bottom: 28px;
+    max-width: 480px;
+}
+
+.bouton-hero {
+    display: inline-block;
+    background-color: #e11d74;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.bouton-hero:hover {
+    background-color: #6a4c93;
+}
+
+/* Contenu éditorial principal */
+main {
+    width: 84%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.petit-titre {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #5c468c;
+    margin-bottom: 6px;
+}
+
+/* Section introduction centrée */
+.apropos-centre {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto 60px auto;
+}
+
+.apropos-centre h2 {
+    font-size: 25px;
+    color: #0b0714;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #e11d74;
+    display: inline-block;
+}
+
+.apropos-centre p {
+    font-size: 15px;
+    color: #46405c;
+}
+
+.apropos-centre em {
+    color: #e11d74;
+    font-weight: bold;
+}
+
+/* Section hybride : image à gauche et texte à droite (Flexbox) */
+.bloc-split {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 28px;
+    border: 1px solid #dfd9eb;
+    border-radius: 8px;
+    margin-bottom: 60px;
+}
+
+.split-image {
+    width: 54%;
+}
+
+.split-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.3s;
+}
+
+.split-image img:hover {
+    transform: scale(1.02);
+}
+
+.split-texte {
+    width: 41%;
+}
+
+.split-texte h2 {
+    font-size: 24px;
+    line-height: 1.3;
+    color: #0b0714;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #e11d74;
+}
+
+.split-texte p {
+    font-size: 14px;
+    color: #46405c;
+    text-align: justify;
+}
+
+.split-texte em {
+    color: #e11d74;
+    font-weight: bold;
+}
+
+/* Tableau comparatif des catégories */
+.section-tableau {
+    text-align: center;
+}
+
+.section-tableau h2 {
+    font-size: 24px;
+    color: #0b0714;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e11d74;
+    display: inline-block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border: 1px solid #dfd9eb;
+}
+
+table thead {
+    background-color: #0b0714;
+    color: white;
+}
+
+table th {
+    padding: 15px 18px;
+    font-size: 13px;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+table td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #ece7f5;
+    font-size: 14px;
+    text-align: left;
+}
+
+table th:last-child, table td:last-child {
+    text-align: center;
+}
+
+/* Alternance des lignes paires */
+tbody tr:nth-child(even) {
+    background-color: #faf9fc;
+}
+
+tbody tr:hover {
+    background-color: #f5eef7;
+}
+
+table td img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    vertical-align: middle;
+    margin-right: 12px;
+    border-radius: 4px;
+}
+
+table td a {
+    display: inline-block;
+    background-color: #1c1824;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+table td a:hover {
+    background-color: #e11d74;
+}
+
+/* Pied de page (Flexbox) */
+footer {
+    background-color: #0b0714;
+    color: white;
+    padding: 26px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 3px solid #e11d74;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+}
+
+footer ul li {
+    margin-right: 20px;
+}
+
+/* Ciblage des liens externes par attribut */
+footer a[href^="https"] {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+footer a[href^="https"]:hover {
+    color: #e38ab0;
+    text-decoration: underline;
+}
+
+.sources {
+    font-size: 12px;
+    color: #b8b0c8;
+}
+
+/* Adaptation mobile et tablette (Media Queries) */
+@media screen and (max-width: 768px) {
+    header, nav ul, .nav-actions, .bloc-split, footer, footer ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header {
+        margin-bottom: 35px;
+    }
+
+    .logo, nav ul {
+        margin-bottom: 12px;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    .btn-contour {
+        margin-right: 0;
+        margin-bottom: 8px;
+    }
+
+    .hero-texte, .apropos-centre, .split-image, .split-texte {
+        width: 100%;
+    }
+
+    .hero-texte h1 {
+        font-size: 36px;
+    }
+
+    .split-image {
+        margin-bottom: 20px;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+        width: 100%;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody tr {
+        margin-bottom: 12px;
+        border: 1px solid #dfd9eb;
+        padding: 10px;
+    }
+
+    table td {
+        border: none;
+    }
+}

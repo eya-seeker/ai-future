@@ -1,0 +1,401 @@
+/* Importation de la police Poppins  */
+@import url('https://googleapis.com');
+
+/* Réinitialisation générale */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', 'Trebuchet MS', sans-serif;
+    background-color: #f4f2f7;
+    color: #1f1b33;
+    line-height: 1.65;
+}
+
+/* Animation d'apparition au chargement */
+@keyframes apparition {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* En-tête supérieur sombre harmonisé avec l'accueil */
+.bandeau-categorie {
+    background-color: #0b0714;
+    color: white;
+    padding: 22px 6% 42px 6%;
+    border-bottom: 3px solid #e11d74;
+}
+
+/* Barre de navigation principale (Flexbox) */
+header {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto 35px auto;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.logo img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 12px;
+    border: 1px solid #9b7bb8;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin: 0 18px;
+}
+
+nav ul a {
+    color: #e4dff0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav ul a:hover {
+    color: #e11d74;
+}
+
+/* Boutons de navigation rapide */
+.nav-actions {
+    display: flex;
+    align-items: center;
+}
+
+.btn-contour {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 8px 20px;
+    border: 1px solid white;
+    border-radius: 20px;
+    margin-right: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-contour:hover {
+    background-color: white;
+    color: #0b0714;
+}
+
+.btn-plein {
+    background-color: #6a4c93;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 8px 20px;
+    border: 1px solid #9b7bb8;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-plein:hover {
+    background-color: #e11d74;
+    border-color: #e11d74;
+}
+
+/* Titre principal de la catégorie */
+.banniere {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    text-align: center;
+    animation: apparition 0.8s;
+}
+
+.banniere h2 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* Conteneur principal : colonne principale et aside (Flexbox) */
+.conteneur {
+    width: 84%;
+    max-width: 1120px;
+    margin: 35px auto 55px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    animation: apparition 1s;
+}
+
+main {
+    width: 68%;
+}
+
+main section, .bloc-aside {
+    background-color: white;
+    border: 1px solid #dfd9eb;
+    border-radius: 8px;
+    padding: 26px;
+    margin-bottom: 24px;
+}
+
+/* Mise en évidence de la section ciblée par ancre (:target) */
+main section:target {
+    border: 2px solid #e11d74;
+}
+
+main section h3, .bloc-aside h3 {
+    color: #0b0714;
+    font-size: 18px;
+    margin-bottom: 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e11d74;
+}
+
+/* Grille à 2 colonnes égales pour les technologies (CSS Grid) */
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.cartes article {
+    background-color: #faf9fc;
+    border: 1px solid #ece7f5;
+    border-radius: 6px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.cartes article:hover {
+    transform: translateY(-3px);
+}
+
+.cartes article img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    transition: transform 0.3s;
+}
+
+.cartes article img:hover {
+    transform: scale(1.03);
+}
+
+.cartes article h4 {
+    color: #5c468c;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.cartes article p {
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Liste ordonnée des métiers impactés */
+.timeline {
+    padding-left: 20px;
+}
+
+.timeline li {
+    background-color: #faf9fc;
+    border: 1px solid #ece7f5;
+    border-radius: 6px;
+    padding: 15px 18px;
+    margin-bottom: 14px;
+    transition: background-color 0.3s;
+}
+
+.timeline li:hover {
+    background-color: #f5eef7;
+}
+
+.timeline li strong {
+    display: block;
+    color: #0b0714;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.timeline li p {
+    font-size: 14px;
+    text-align: justify;
+}
+
+.timeline li em {
+    color: #e11d74;
+    font-weight: bold;
+}
+
+.timeline li:last-child {
+    margin-bottom: 0;
+}
+
+/* Grille à 2 colonnes pour les compétences à acquérir (CSS Grid) */
+.grille-competences {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.grille-competences div {
+    background-color: #faf9fc;
+    border: 1px solid #dfd9eb;
+    border-radius: 6px;
+    padding: 15px 16px;
+}
+
+.grille-competences dt {
+    color: #5c468c;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.grille-competences dd {
+    font-size: 13px;
+    color: #46405c;
+    line-height: 1.5;
+}
+
+/* Colonne latérale (<aside>) */
+aside {
+    width: 29%;
+}
+
+.bloc-aside iframe, .bloc-aside video {
+    width: 100%;
+    height: 185px;
+    border: 1px solid #dfd9eb;
+    border-radius: 6px;
+}
+
+.bloc-chiffre {
+    background-color: #0b0714;
+    color: white;
+    padding: 22px;
+    border-radius: 8px;
+    border-top: 3px solid #e11d74;
+    text-align: center;
+}
+
+.bloc-chiffre .chiffre {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+    color: #e38ab0;
+    margin-bottom: 6px;
+}
+
+.bloc-chiffre p {
+    font-size: 13px;
+    color: #cbc4de;
+    line-height: 1.5;
+}
+
+/* Pied de page (Flexbox) */
+footer {
+    background-color: #0b0714;
+    color: white;
+    padding: 26px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 3px solid #e11d74;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+footer ul li {
+    margin-right: 20px;
+    margin-bottom: 6px;
+}
+
+footer a[href^="https"] {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+footer a[href^="https"]:hover {
+    color: #e38ab0;
+    text-decoration: underline;
+}
+
+footer p {
+    font-size: 12px;
+    color: #b8b0c8;
+}
+
+/* Adaptation mobile et tablette (Media Queries) */
+@media screen and (max-width: 768px) {
+    header, nav ul, .nav-actions, .conteneur, footer, footer ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header {
+        margin-bottom: 25px;
+    }
+
+    .logo, nav ul {
+        margin-bottom: 12px;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    .btn-contour {
+        margin-right: 0;
+        margin-bottom: 8px;
+    }
+
+    .banniere h2 {
+        font-size: 22px;
+    }
+
+    .conteneur {
+        width: 94%;
+    }
+
+    main, aside {
+        width: 100%;
+    }
+
+    /* Passage des grilles CSS de 2 colonnes à 1 colonne sur mobile */
+    .cartes, .grille-competences {
+        grid-template-columns: 1fr;
+    }
+
+    footer ul li {
+        margin: 5px 0;
+    }
+}
